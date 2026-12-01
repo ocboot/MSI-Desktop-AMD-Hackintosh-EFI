@@ -1,0 +1,91 @@
+{
+  "repo": "MSI-Desktop-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "MSI Desktop AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MSI Desktop AMD (10 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "msi"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/MSI/A520M PRO-VH",
+      "slug": "msi-a520m-pro-vh-efi",
+      "title_en": "MSI A520M PRO-VH",
+      "folder": "MSI-A520M-PRO-VH",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/MSI/A520M-A Pro",
+      "slug": "msi-a520m-a-pro-efi",
+      "title_en": "MSI A520M-A Pro",
+      "folder": "MSI-A520M-A-Pro",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/MSI/B450M MORTAR",
+      "slug": "msi-b450m-mortar-rx6950xt-efi",
+      "title_en": "MSI B450M MORTAR",
+      "folder": "MSI-B450M-MORTAR",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/MSI/B450M-A PRO MAX",
+      "slug": "msi-b450m-a-pro-max-efi",
+      "title_en": "MSI B450M-A PRO MAX",
+      "folder": "MSI-B450M-A-PRO-MAX",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/MSI/B550M MORTAR",
+      "slug": "msi-mag-b550m-mortar-wifi-efi",
+      "title_en": "MSI MAG B550M MORTAR WIFI",
+      "folder": "MSI-MAG-B550M-MORTAR-WIFI",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/MSI/X670E TOMAHAWK WIFI",
+      "slug": "msi-mag-x670e-tomahawk-wifi-efi",
+      "title_en": "MSI MAG X670E TOMAHAWK WIFI",
+      "folder": "MSI-MAG-X670E-TOMAHAWK-WIFI",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/MSI/PRO A620M-E",
+      "slug": "msi-pro-a620m-e-rx6600xt-efi",
+      "title_en": "MSI PRO A620M-E",
+      "folder": "MSI-PRO-A620M-E",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/MSI/PRO B650M-B",
+      "slug": "msi-pro-b650m-b-efi",
+      "title_en": "MSI PRO B650M-B",
+      "folder": "MSI-PRO-B650M-B",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/MSI/B650M Gaming Plus WiFi",
+      "slug": "msi-pro-b650m-b-rx6750gre-efi",
+      "title_en": "MSI Pro B650M-B RX6750GRE",
+      "folder": "MSI-Pro-B650M-B-RX6750GRE",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/MSI/TRX40 PRO 10G",
+      "slug": "msi-trx40-pro-10g-rx6950xt-efi",
+      "title_en": "MSI TRX40 PRO 10G",
+      "folder": "MSI-TRX40-PRO-10G",
+      "version": "1.0.8"
+    }
+  ]
+}
