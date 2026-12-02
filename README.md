@@ -17,16 +17,16 @@
 
 ## Supported Models
 
-- **MSI A520M PRO-VH** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-A520M-PRO-VH-EFI.7z) · [Details](https://ocboot.com/msi-a520m-pro-vh-efi/)
-- **MSI A520M-A Pro** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-A520M-A-Pro-EFI.7z) · [Details](https://ocboot.com/msi-a520m-a-pro-efi/)
-- **MSI B450M MORTAR** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-B450M-MORTAR-EFI.7z) · [Details](https://ocboot.com/msi-b450m-mortar-rx6950xt-efi/)
-- **MSI B450M-A PRO MAX** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-B450M-A-PRO-MAX-EFI.7z) · [Details](https://ocboot.com/msi-b450m-a-pro-max-efi/)
-- **MSI MAG B550M MORTAR WIFI** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-MAG-B550M-MORTAR-WIFI-EFI.7z) · [Details](https://ocboot.com/msi-mag-b550m-mortar-wifi-efi/)
-- **MSI MAG X670E TOMAHAWK WIFI** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-MAG-X670E-TOMAHAWK-WIFI-EFI.7z) · [Details](https://ocboot.com/msi-mag-x670e-tomahawk-wifi-efi/)
-- **MSI PRO A620M-E** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-PRO-A620M-E-EFI.7z) · [Details](https://ocboot.com/msi-pro-a620m-e-rx6600xt-efi/)
-- **MSI PRO B650M-B** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-PRO-B650M-B-EFI.7z) · [Details](https://ocboot.com/msi-pro-b650m-b-efi/)
-- **MSI Pro B650M-B RX6750GRE** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-Pro-B650M-B-RX6750GRE-EFI.7z) · [Details](https://ocboot.com/msi-pro-b650m-b-rx6750gre-efi/)
-- **MSI TRX40 PRO 10G** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-TRX40-PRO-10G-EFI.7z) · [Details](https://ocboot.com/msi-trx40-pro-10g-rx6950xt-efi/)
+- **MSI A520M PRO-VH** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-A520M-PRO-VH-EFI.7z) · [Details](https://ocboot.com/msi-a520m-pro-vh-hackintosh-efi/)
+- **MSI A520M-A Pro** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-A520M-A-Pro-EFI.7z) · [Details](https://ocboot.com/msi-a520m-a-pro-hackintosh-efi/)
+- **MSI B450M MORTAR** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-B450M-MORTAR-EFI.7z) · [Details](https://ocboot.com/msi-b450m-mortar-rx6950xt-hackintosh-efi/)
+- **MSI B450M-A PRO MAX** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-B450M-A-PRO-MAX-EFI.7z) · [Details](https://ocboot.com/msi-b450m-a-pro-max-hackintosh-efi/)
+- **MSI MAG B550M MORTAR WIFI** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-MAG-B550M-MORTAR-WIFI-EFI.7z) · [Details](https://ocboot.com/msi-mag-b550m-mortar-wifi-hackintosh-efi/)
+- **MSI MAG X670E TOMAHAWK WIFI** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-MAG-X670E-TOMAHAWK-WIFI-EFI.7z) · [Details](https://ocboot.com/msi-mag-x670e-tomahawk-wifi-hackintosh-efi/)
+- **MSI PRO A620M-E** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-PRO-A620M-E-EFI.7z) · [Details](https://ocboot.com/msi-pro-a620m-e-rx6600xt-hackintosh-efi/)
+- **MSI PRO B650M-B** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-PRO-B650M-B-EFI.7z) · [Details](https://ocboot.com/msi-pro-b650m-b-hackintosh-efi/)
+- **MSI Pro B650M-B RX6750GRE** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-Pro-B650M-B-RX6750GRE-EFI.7z) · [Details](https://ocboot.com/msi-pro-b650m-b-rx6750gre-hackintosh-efi/)
+- **MSI TRX40 PRO 10G** — [EFI Download](https://github.com/ocboot/MSI-Desktop-AMD-Hackintosh-EFI/releases/download/latest/MSI-TRX40-PRO-10G-EFI.7z) · [Details](https://ocboot.com/msi-trx40-pro-10g-rx6950xt-hackintosh-efi/)
 
 ## Installation Guide
 
