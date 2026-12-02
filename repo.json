@@ -4,7 +4,7 @@
   "platform": "AMD",
   "device_type": "Desktop",
   "display_name": "MSI Desktop AMD",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MSI Desktop AMD (10 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for MSI Desktop AMD Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
